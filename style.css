@@ -1,0 +1,458 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  /* font size */
+  --font-size-s: 20px;
+  --font-size-m: 24px;
+  --font-size-xl: 56px;
+
+  /* Color */
+  --primary-color: #6b2e8e;
+  --black-color: #000000;
+  --white-color: #ffffff;
+  --green-color: #6a8a50;
+  --brown-color: #8a7a6a;
+  --bg-secon-color: #fff8f0;
+  --bg-brown: #d9b17a;
+  --bg-brown-light: #e2c194;
+
+  /* border */
+  --border-radius: 12px;
+  --border-radius-s: 8px;
+  --border-radius-ss: 4px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+nav {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 8px 48px;
+  margin: 0;
+
+  background: var(--bg-secon-color);
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.2);
+}
+
+nav .container {
+  margin: auto;
+  max-width: 1520px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* header styling */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  gap: 12px;
+  font-size: var(--font-size-m);
+  color: var(--primary-color);
+}
+
+.logo h2 {
+  margin: 0;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+  aspect-ratio: 1;
+}
+
+nav .nav-menu {
+  max-width: 762px;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .nav-menu .menu-list {
+  font-size: 16px;
+}
+
+nav .nav-menu .menu-list a {
+  color: var(--black-color);
+}
+
+nav .nav-menu .menu-list .button-nav {
+  color: white;
+  background: var(--primary-color);
+  padding: 16px 32px;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--primary-color);
+  transition: 0.3s ease;
+}
+
+nav .nav-menu .menu-list .button-nav:hover {
+  background: transparent;
+  color: var(--primary-color);
+}
+
+section {
+  padding: 80px 120px;
+}
+
+/* Home styling */
+.home {
+  padding-top: 140px;
+  background: var(--bg-secon-color);
+}
+
+.home .container {
+  margin: auto;
+  max-width: 1320px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home .text {
+  margin-right: 20px;
+}
+
+.home .text h1 {
+  color: var(--primary-color);
+  font-size: var(--font-size-xl);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.home .text p {
+  max-width: 80%;
+  color: var(--black-color);
+  font-size: medium;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.home .text .button-home {
+  display: flex;
+  gap: 10px;
+}
+.home .text .button-home button {
+  padding: 16px 32px;
+  border: none;
+  border-radius: var(--border-radius);
+  transition: 0.3s ease;
+}
+
+.home .text .button-home button:hover {
+  background: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+}
+
+.home .text .button-home .rice {
+  color: white;
+  background: var(--primary-color);
+  border-radius: var(--border-radius);
+}
+
+.home .container img {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Our Rice Heritage styling*/
+.rice-heritage {
+  background: var(--white-color);
+}
+
+.rice-heritage .container {
+  margin: auto;
+  max-width: 1320px;
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rice-heritage .container img {
+  height: 420px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+.rice-heritage .container .text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rice-heritage .container .text h2 {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.rice-heritage .container .text p {
+  color: var(--brown-color);
+  font-weight: 300;
+}
+
+.rice-heritage .container .text .lead-farmer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.rice-heritage .container .text .lead-farmer img {
+  width: 56px;
+  height: 56px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.rice-heritage .container .text .lead-farmer .name .lead-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.rice-heritage .container .text .lead-farmer .name .position {
+  font-size: 12px;
+  font-weight: 300;
+  margin-top: 5px;
+}
+
+/* vatieties styling */
+.vatieties {
+  background: var(--bg-secon-color);
+}
+
+.vatieties .container {
+  margin: auto;
+  max-width: 1320px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+}
+
+.vatieties .container .text h2 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.vatieties .container .text p {
+  max-width: 542px;
+  color: var(--brown-color);
+  font-weight: 300;
+  text-align: center;
+}
+
+.vatieties .container .rice-list {
+  margin: auto;
+  display: flex;
+  gap: 30px;
+}
+
+.vatieties .container .rice-list .rice {
+  max-width: 320px;
+  background: var(--white-color);
+  padding: 0;
+  border-radius: var(--border-radius-s);
+  box-shadow: 0 0.2px 8px 0 rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.vatieties .container .rice-list .rice:hover {
+  translate: 0 -10px;
+}
+
+.vatieties .container .rice-list .rice img {
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.vatieties .container .rice-list .rice img:hover {
+  transform: scale(1.1);
+}
+
+.text-rice {
+  padding: 24px;
+}
+
+.text-rice h2 {
+  padding-bottom: 20px;
+  font-size: x-large;
+  font-weight: 400;
+}
+
+.text-rice p {
+  color: var(--brown-color);
+  font-weight: 300;
+  padding-bottom: 20px;
+}
+
+.text-rice a {
+  color: var(--green-color);
+  padding: 20px 0;
+}
+
+.kitchen-section {
+  background: var(--bg-brown);
+}
+
+.kitchen-section .container {
+  margin: auto;
+}
+
+.kitchen-section .text {
+  text-align: center;
+}
+
+.kitchen-section .text h2 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.kitchen-section .text p {
+  margin: auto;
+  max-width: 542px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.kitchen-section .container .benefit {
+    
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+
+}
+
+.benefit .benefit-list {
+  max-width: 320px;
+
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.benefit .benefit-list .icon {
+  background: var(--bg-brown-light);
+  border-radius: 50%;
+  width: fit-content;
+  aspect-ratio: 1;
+  margin-bottom: 20px;
+}
+
+.benefit .benefit-list .icon img {
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-section {
+  background-image: url("images/Rustic\ wooden\ Thai\ porch.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.contact-section form {
+  max-width: 720px;
+  background: var(--white-color);
+  padding: 40px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--border-radius-s);
+  box-shadow: 0 0.2px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.contact-section form h2 {
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-section form p {
+  margin: auto;
+  margin-bottom: 30px;
+  max-width: 500px;
+  font-weight: 300;
+  text-align: center;
+  color: var(--brown-color);
+}
+
+.contact-section form label {
+  font-size: small;
+  font-weight: 300;
+  margin: 8px 0;
+}
+
+.contact-section form input {
+  width: 100%;
+  height: 50px;
+  border: 1px solid gainsboro;
+  border-radius: var(--border-radius-ss);
+  padding: 10px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.contact-section form textarea {
+  height: 80px;
+  padding: 10px;
+  color: gray;
+  border: 1px solid gainsboro;
+  margin-bottom: 20px;
+  border-radius: var(--border-radius-ss);
+  resize: vertical;
+}
+
+.contact-section form .send{
+    width: 100%;
+    margin-top: 20px;
+    padding: 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: 1px solid var(--primary-color);
+    font-size: large;
+    font-weight: 300;
+    border-radius: var(--border-radius);
+    transition: 0.3s ease;
+    
+}
+
+.contact-section form .send:hover{
+    color: var(--primary-color);
+    background: transparent;
+}
